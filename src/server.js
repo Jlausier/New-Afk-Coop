@@ -37,7 +37,8 @@ app.use(express.static(path.join(__dirname, "../public")));
 app.use("/js", express.static(path.join(__dirname)));
 
 /* ===== ROUTES ===== */
-app.use("/api/search", searchRoutes); // optional
+app.use("/api/search", require("./routes/searchRoutes"));
+
 
 // Root route -> index.html
 app.get("/", (req, res) => {
